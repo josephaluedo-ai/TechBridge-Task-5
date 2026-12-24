@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #173b65;
+    margin-bottom: 10px;
+}
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 15px;
+}
+.progress-section {
+    margin: 25px 0;
+    padding: 15px;
+    background: #f5f8fc;
+    border-radius: 10px;
+}
+.progress-section h3 {
+    color: #173b65;
+    margin-bottom: 12px;
+}
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.progress {
+    width: 0%;
+    height: 100%;
+    background: #16a34a;
+    transition: width 0.4s ease;
+}
+#percentage {
+    color: #16a34a;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#completed-count {
+    font-size: 14px;
+}
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f5f8fc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+.task input {
+    width: 19px;
+    height: 19px;
+    accent-color: green;
+    cursor: pointer;
+}
+.task label {
+    flex: 1;
+    font-size: 14px;
+    cursor: pointer;
+}
+.status {
+    font-size: 12px;
+    color: #d97706;
+    font-weight: bold;
+}
+.task.completed {
+    background: #e9f8ee;
+}
+.task.completed label {
+    text-decoration: line-through;
+    color: green;
+}
+.task.completed .status {
+    color: green;
+}
+@media (max-width: 480px) {
+    .container {
+        padding: 18px;
+    }
+    .task {
+        padding: 12px;
+    }
+    .task label {
+        font-size: 12px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+        <div class="container">
+        <h1>My Daily Tasks</h1>
+        <p>Tick each task when completed.</p>
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <h3>Overall Progress</h3>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <p id="percentage">0%</p>
+            <p id="completed-count">
+                0 of 8 tasks completed
+            </p>
+        </div>
+        <!-- Task List -->
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Create a Homepage</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Design Navigation Links</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Add Images</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Create About Section</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Apply CSS Styling</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Make Website Responsive</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Test Website Links</label>
+            <span class="status">Pending</span>
+        </div>
+        <div class="task">
+            <input type="checkbox" class="task-check">
+            <label>Publish Website</label>
+            <span class="status">Pending</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

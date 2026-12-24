@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Hub</title>
+    <link rel="stylesheet" href="CSS/challenge-hub.css">
+</head>
+<body>
+     <div class="wrapper">
+        <header>
+            <img src="image/techbridge-logo.png" alt="Tech Bridge Logo">
+
+            <nav class="primary-navigation">
+                <ul>
+                    <li><a href="index.html">Home</a> </li>
+                    <li><a href="programe.html">Programes</a></li>
+                    <li><a href="task-informations.html">Tasks</a></li>
+                    <li><a href="challenge-hub.html">Challenge Hub</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <section>
+        <div class="lead-two-column-template wrapper">
+                        <h1><span>TechBridge</span> Challenge Hub</h1>
+                            <div class="programs-bg">
+                                <p>Explore practical challenges designed to help TechBridge interns apply their skills and gain real-world experience.</p>
+                                <h2>Explore Challenges Hub</h2>
+                                <p>Choose a challenge, test your knowledge, develop practical skills and build projects that demonstrate your abilities.<strong> Select a track and difficulty level to find a challenge.</strong></p>
+                                
+                                <! ------- FILTERS --------- >
+                <section class="filter-section">
+                    <h2>Find Your Challenge </h2>
+                    <div class="filters">
+                        <div class="filter-group">
+                            <label for="trackFilter">Filter TechBridge tracks</label>
+                            <select id="trackFilter">
+                                <option value="All">All Tracks</option>
+                                <option value="Data Analysis">Data Analysis</option>
+                                <option value="Web Development">Web Development</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="difficultyFilter">Filter by Difficulty</label>
+                            <select id="difficultyFilter">
+                                <option value="All">All Difficulties</option>
+                                <option value="Beginner">Beginner</option>
+                                <option value="Intermediate">Intermediate</option>
+                            </select>
+                        </div>
+                </div>
+            </section>
+        </div>
+    </section>
+    <!-- CHALLENGE CARDS -->
+<main class="wrapper">
+    <div class="challenge-grid" id="challengeGrid">
+    </div>
+</main>
+<!-- CHALLENGE DETAILS MODAL -->
+<div class="modal" id="challengeModal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modalTitle"
+     aria-hidden="true">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal"
+                aria-label="Close popup">&times;</button>
+        <h2 id="modalTitle">Challenge Details</h2>
+        <p class="modal-track" id="modalTrack"></p>
+        <h3>Challenge Objective</h3>
+        <p id="modalObjective"></p>
+        <h3>Skills Required</h3>
+        <ul id="modalSkills"></ul>
+        <h3>Tools That May Be Used</h3>
+        <ul id="modalTools"></ul>
+        <h3>What the Intern Needs to Produce</h3>
+        <p id="modalProduce"></p>
+        <h3>Estimated Time</h3>
+        <p id="modalTime"></p>
+        <h3>Expected Result</h3>
+        <p id="modalResult"></p>
+    </div>
+</div>
+<div class="wrapper">
+        <h2><span>TechBridge:</span> Social Media links</h2>
+        <footer>
+            <a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com"><img src="image/1796598170026.png" alt="WhatsApp"></a>
+            <a href="https://www.linkedin.com/company/techbridge-services/"><img src="image/1796598170047.png" alt="Linkedin Location"></a>
+            <a href="techbridgebaslink@gmail.com"><img src="image/1796598303452.png" alt="E-mail Address"></a>
+            <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/"><img src="image/1796598170084.png" alt="Facebook"></a>
+            <a href="#"><img src="image/1796598170065.png" alt="Instegram"></a>
+        </footer>
+    </div> 
+    <script src="JS/challenge-hub.js" ></script>
+
+</body>
+</html>

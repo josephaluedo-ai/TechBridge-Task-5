@@ -1,0 +1,308 @@
+*{
+   box-sizing:border-box;
+    
+}
+
+body{
+    font-family:sans-serif;
+    color:#1b281b;
+    font-size: 1.2rem;
+     line-height: 1.5;
+}
+header {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    @media (width < 720px) {
+        display: block;
+        gap: 5px;
+    }
+   
+}
+header img {
+    width: 150px;
+    height: 150px;
+     @media (width < 720px) {
+        justify-content: center;
+    }
+}
+h1{
+    text-align: center;
+    font-size: 1.75rem;
+    @media (width < 720px) {
+    font-size: 1.1rem;
+    }
+}
+h1 span{
+    text-align: center;
+    font-size: 1.75rem;
+     @media (width < 720px) {
+    font-size: 1.1rem;
+    }
+}
+h2{
+    color:#cb721c;
+}
+
+h4{
+    background-color: #eaeff0;
+    color: inherit;
+}
+
+span{
+    color: #087A98;
+}
+section {
+    margin-block: 50px;
+}
+img{
+    display: block;
+    max-inline-size: 100%;
+}
+
+
+footer{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+   padding-block-end: 10px;
+
+   @media (width < 720px) {
+   font-size: 1.1rem;
+
+   }
+}
+
+
+.primary-navigation ul{
+    display: flex;
+    gap: 20px;
+    padding: 20px;    
+    list-style: none;
+    @media (width < 720px) {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+   
+}
+
+.primary-navigation a{
+    text-decoration: none;
+    color:#087A98;
+    font-weight: bold;
+    justify-content: space-between;
+}
+
+.primary-navigation a:hover{
+    color: #cb721c;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+.wrapper{
+    max-inline-size: 1000px;
+    margin-inline: auto;
+}
+.teal-bg{
+    background-color:#087A98;
+    color: #ffffff;
+    padding-block: 10px;
+    padding-inline: 8px;
+    border-radius: 8px;
+    margin-block: 10px;
+}
+.teal-bg h2 {
+    text-align: center;
+    background-color: #eaeff0;
+    padding: 15px;
+}
+.teal-bg h3{
+    color: #cb721c;
+    text-align: center;
+    background-color: #eaeff0;
+    padding: 15px;
+    font-size: 1.3rem;
+    border-radius: 8px;
+}
+.pic-tag{
+     box-shadow: 0 0 7px  rgba(0,0,0,0.5);
+     background-color: #eaeff0;
+     padding-block-end: 2px;
+     margin-inline-end: 0px;
+}
+.pic-tag p{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+.two-column-template{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+    margin-inline: 10px;
+    margin-block-end: 10px;
+    padding-inline: 10px;
+
+    @media (width < 720px) {
+        display: block;
+        background-color: #eaeff0;
+        padding-inline: 10px;
+        padding-block-end: 10px;
+        box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+       
+    }
+}
+
+.two-column-template h3{
+    text-align: center;
+}
+
+.two-column-template h3 a{
+    text-align: center;
+    color: #cb721c;
+}
+
+
+.two-column-template p{
+    text-align: justify;
+    padding-inline: 10px;
+   
+}
+.lead-two-column-template{
+     box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+     background-color: #eaeff0;
+     padding-inline: 10px;
+     padding-block-end: 10px;
+        
+     
+}
+.lead-two-column-template h2{
+    text-align:center;
+}
+
+.programs-bg{
+    background-color:#ffffff;
+    padding-inline: 15px;
+    padding-block: 10px;
+    text-align: justify;
+    margin-block-end: 50px;
+    border-bottom: solid 20px #087A98;
+    border-radius: 10px;
+    text-indent: 40px;
+}
+
+
+.task {
+    display: block;
+    align-items:center;
+    gap: 10px;
+    background: #eaeff0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+}
+
+.task-days{
+    color: #cb721c;
+    font-size: 1.75rem;
+    font-weight: bold;
+}
+
+<!----- JS CSS styling starts here  ----->
+
+.track-buttons {
+    display: flex;
+    justify-content:center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+button {
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 10px;
+}
+
+.track-btn {
+    background: #087A98;
+    color: white;
+}
+
+.track-btn:hover {
+    background: #087A98;
+    transform: translateY(-3px);
+}
+
+.track-buttons-wrapper{
+    margin: 40px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    
+}
+
+.hidden {
+    display: none;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+#trackDescription {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.task-card {
+    background: #f0f7ff;
+    border-left: 5px solid #087A98;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+     box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+}
+
+#switchTrack {
+    background: #12345a;
+    color: white;
+}
+#closeTrack {
+    background: #198754;
+    color: white;
+}
+#switchTrack:hover,
+#closeTrack:hover {
+    opacity: 0.8;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .track-buttons-wrapper {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+    .track-buttons {
+        flex-direction: column;
+    }
+    .track-btn {
+        width: 100%;
+    }
+    .navigation button {
+        width: 100%;
+    }
+}
+
+
